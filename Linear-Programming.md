@@ -26,4 +26,7 @@ There are only 80 hours of labour available.
 
 <img width="1520" height="768" alt="image" src="https://github.com/user-attachments/assets/4508ed39-d19e-40b1-951f-a2668d20619f" />
 
-Time:2:35
+So my first task will be to translate this problem into equation as we described. Let's denote x=number of tables. In other words, if you create x tables you use 10x units of lumber and 5x hours of labour. (20 y)
+We denote y as the number of bookcases. To create y units of bookcases we use 20 units of lumber and 4 hours of labour (4y)
+Now we can write the equations.
+Time:3:07
