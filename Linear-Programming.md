@@ -10,4 +10,20 @@ What optimisation means? It means find the minimum or maximum value of the funct
 <img width="1470" height="662" alt="image" src="https://github.com/user-attachments/assets/5d16566b-71b0-47a1-8c71-7440d9023124" />
 The above constraints are all linear--they are not square and sine values.
 
-Time:1:25
+So in linear programming we try to optimise some linear functions subject to some linear constraints.
+To give an example of linear programming, I will give you an example of carpenter problem. Carpenter can make table or bookcases. If he choose to make table. It takes
+
+<img width="1714" height="458" alt="image" src="https://github.com/user-attachments/assets/cffd8174-cf6c-4d88-a374-1837d9de4b5f" />
+
+If he decides to make bookcases:
+<img width="1578" height="442" alt="image" src="https://github.com/user-attachments/assets/da9fd490-ea8f-4110-889e-8ced9e8bc29d" />
+
+There are more constraints are available. There are on 200 units of lumber:
+
+<img width="1640" height="882" alt="image" src="https://github.com/user-attachments/assets/e011ff62-581e-4f67-bec6-37514e9338a7" />
+
+There are only 80 hours of labour available.
+
+<img width="1520" height="768" alt="image" src="https://github.com/user-attachments/assets/4508ed39-d19e-40b1-951f-a2668d20619f" />
+
+Time:2:35
