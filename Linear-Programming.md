@@ -29,4 +29,25 @@ There are only 80 hours of labour available.
 So my first task will be to translate this problem into equation as we described. Let's denote x=number of tables. In other words, if you create x tables you use 10x units of lumber and 5x hours of labour. (20 y)
 We denote y as the number of bookcases. To create y units of bookcases we use 20 units of lumber and 4 hours of labour (4y)
 Now we can write the equations.
-Time:3:07
+
+Now the first question is what I am trying to optimise. I definitely want to maximise my money.
+
+<img width="1548" height="940" alt="image" src="https://github.com/user-attachments/assets/c9306e8a-409a-4df6-9e0c-a33121254ad6" />
+
+So I want to optimise the following linear function:
+<img width="1496" height="1106" alt="image" src="https://github.com/user-attachments/assets/a905e6b9-d80a-4926-93d4-ea053d01e7f6" />
+Now what are my constraints:
+Constraints on my labour (i.e., how many hours I can work on)
+The rule is 5 hrs for table and 4 hrs for bookcases. So total hours spent on table and bookcases must be less than 80 hours I am willing to spend:
+<img width="1440" height="928" alt="image" src="https://github.com/user-attachments/assets/d3229db6-ff84-4c97-89f6-807e82d33dc0" />
+
+Then if we want to consider the constraint on lumber
+
+To create a table, we need 10 units of lumber and to create a bookcase, we need 20 units of lumber. So total lumber user in both items must be equal to or less than 200 units of lumber available. Again another inequality. 
+Again total number of bookcases made or table made-- cannot be negative:
+<img width="1458" height="568" alt="image" src="https://github.com/user-attachments/assets/86213e50-f1fd-4fa0-ae2d-3e498c88baa3" />
+
+To solve this problem we'd like to introduce simplex method.
+
+
+Time:4:11
