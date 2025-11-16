@@ -48,6 +48,19 @@ Again total number of bookcases made or table made-- cannot be negative:
 <img width="1458" height="568" alt="image" src="https://github.com/user-attachments/assets/86213e50-f1fd-4fa0-ae2d-3e498c88baa3" />
 
 To solve this problem we'd like to introduce simplex method.
+To grab these inequalities we we will turn to Maple learns app.
+So we have first inequalities 5x+4y<80
+
+<img width="1278" height="360" alt="image" src="https://github.com/user-attachments/assets/1998eb07-7648-434b-aace-a54c2e073d2a" />
 
 
-Time:4:11
+
+so In the above graph, the line represents the 5x+4y which is equal to 80. The portion green area is beneath that line.
+The next inequalities were 10x+20y<200
+Now see the following figure--we have two areas: 1) the first area is under light green line and another area is under dark green line. 
+<img width="1350" height="590" alt="image" src="https://github.com/user-attachments/assets/59d58653-7a6e-4a6a-a59a-26db94449871" />
+
+The dark green regions is the area under both of these lines--which we are going to focus on.
+
+
+Time:5:44
