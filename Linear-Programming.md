@@ -80,5 +80,5 @@ The maximum and minimum value of this problem must be on one of the vertices.
 This has to be this middle one:
 <img width="1354" height="980" alt="image" src="https://github.com/user-attachments/assets/de3070a8-fa48-439f-b51b-f3eda830b6c6" />
 
-
-Time:7:15
+Intuitively, I want to find the point where I can use all available lumber and labour and get the maximum profit. That vertex points has all these qualities ( where we use all labour and lumber)  
+Time:7:23
