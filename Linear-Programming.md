@@ -62,5 +62,16 @@ Now see the following figure--we have two areas: 1) the first area is under ligh
 
 The dark green regions is the area under both of these lines--which we are going to focus on.
 
+So the following is the image we got and I highlight a rectangle in yellow reguion.
+<img width="1430" height="924" alt="image" src="https://github.com/user-attachments/assets/b4a0e9f1-9769-4987-bfe6-4f5c2a5a5b76" />
 
-Time:5:44
+This region is identified with various inequalities.
+
+<img width="1498" height="956" alt="image" src="https://github.com/user-attachments/assets/83118463-e389-4586-8dec-72c78b3a4d0d" />
+
+In the following yellow rectangle, we have one side where 10x+20y is equal to 200 and another side where 5x+4y equal to 80. 
+<img width="1340" height="934" alt="image" src="https://github.com/user-attachments/assets/2ad07da1-3141-45ab-bb55-9d5c63acb049" />
+These are the boundary of these regions. 
+What these 4 regions of rectangles do, it bounds the feasible region. so any value of x and y in this quadruple is possible. It does not violet my constraints. But the question is which of these yellow points inside the quadruple is the best that gives me most money or maximizes my linear function?
+
+Time:6:55
