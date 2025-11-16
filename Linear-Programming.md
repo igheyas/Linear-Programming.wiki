@@ -73,5 +73,12 @@ In the following yellow rectangle, we have one side where 10x+20y is equal to 20
 <img width="1340" height="934" alt="image" src="https://github.com/user-attachments/assets/2ad07da1-3141-45ab-bb55-9d5c63acb049" />
 These are the boundary of these regions. 
 What these 4 regions of rectangles do, it bounds the feasible region. so any value of x and y in this quadruple is possible. It does not violet my constraints. But the question is which of these yellow points inside the quadruple is the best that gives me most money or maximizes my linear function?
+One thing to note here. There are four vertices in the region which means we have four different inequalities. If we have more inequalities, we will have more vertices:
+<img width="1372" height="934" alt="image" src="https://github.com/user-attachments/assets/64ba56d6-21a5-4a35-b423-74ad2fdb9885" />
 
-Time:6:55
+The maximum and minimum value of this problem must be on one of the vertices.
+This has to be this middle one:
+<img width="1354" height="980" alt="image" src="https://github.com/user-attachments/assets/de3070a8-fa48-439f-b51b-f3eda830b6c6" />
+
+
+Time:7:15
