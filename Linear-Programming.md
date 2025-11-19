@@ -95,6 +95,13 @@ Now I can take the value of x and plug it into either of the above equations and
 
 <img width="1414" height="968" alt="image" src="https://github.com/user-attachments/assets/cdab6f0f-9e05-4781-b0e6-768ef70cd1f4" />
 
+Next we need to find out how much money we get from these x and y values. I was considering following function for finding the amount of revenue it will generate:
+
+<img width="1304" height="430" alt="image" src="https://github.com/user-attachments/assets/5a690764-45fe-4707-90ac-286f4db70995" />
 
 
-Time:9:03
+In the above equation x and y were the number of table and the number of bookcases we are making. So if we plug into the value of number of x and y into the equation we will get the revenue:
+<img width="1518" height="708" alt="image" src="https://github.com/user-attachments/assets/0e3ae8ae-2f80-4a1e-a46d-cc461b967201" />
+
+
+Time:9:26
