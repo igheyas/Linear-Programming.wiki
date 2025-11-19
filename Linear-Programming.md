@@ -80,5 +80,21 @@ The maximum and minimum value of this problem must be on one of the vertices.
 This has to be this middle one:
 <img width="1354" height="980" alt="image" src="https://github.com/user-attachments/assets/de3070a8-fa48-439f-b51b-f3eda830b6c6" />
 
-Intuitively, I want to find the point where I can use all available lumber and labour and get the maximum profit. That vertex points has all these qualities ( where we use all labour and lumber)  
-Time:7:23
+Intuitively, I want to find the point where I can use all available lumber and labour and get the maximum profit. That vertex points has all these qualities ( where we use all labour and lumber) 
+But how do I find the location of this vertex and how much money do I make here. So what we really want to see is the two different equations here that uses the full amount of labour and lumber:
+<img width="912" height="638" alt="image" src="https://github.com/user-attachments/assets/887b5c5e-8e6c-4c1b-9091-51c73748dc3f" />
+ 
+Now if we solve these two equations, we get y values from these two equations:
+<img width="1540" height="676" alt="image" src="https://github.com/user-attachments/assets/8bc473cc-0703-4422-a2d8-fcbd0ace2bf9" />
+
+To find the intersection of these two lines, we need to set the two values of Y equal to each other. By doing this we can solve the value of x:
+<img width="1546" height="950" alt="image" src="https://github.com/user-attachments/assets/36d9055e-80fa-4ed9-8d3a-aca7f3c19403" />
+
+<img width="1648" height="1156" alt="image" src="https://github.com/user-attachments/assets/69e01c3c-c813-4e36-b1ec-2ebb8dcc798a" />
+Now I can take the value of x and plug it into either of the above equations and get the value of y.
+
+<img width="1414" height="968" alt="image" src="https://github.com/user-attachments/assets/cdab6f0f-9e05-4781-b0e6-768ef70cd1f4" />
+
+
+
+Time:9:03
