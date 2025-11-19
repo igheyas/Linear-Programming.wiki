@@ -122,5 +122,12 @@ Another vertex is much better where we create 16 table and no bookcases give us 
 
 Finally no surprise, If we make 0 table and 0 bookcase we get 0 revenue. So this method will say us maximum and minimum revenue on the vertex. So Revenue £3067 and £0 both are on the vertex. Now I'll go to Maple learn for this next point:
 <img width="844" height="536" alt="image" src="https://github.com/user-attachments/assets/db043bb4-35fe-49ef-b6db-c2dc96011daa" />
+I will go and plot this function I have
+
+<img width="2504" height="776" alt="image" src="https://github.com/user-attachments/assets/477879af-e3a6-4840-bc53-cdd9143578dc" />
+
+The last equation is a new addition. The last equation is plotted in the blue line and that blue line goes exactly through that intersection point:
+<img width="1746" height="1194" alt="image" src="https://github.com/user-attachments/assets/3ab67e51-95e3-4ffd-b005-44318b610724" />
+
 
 Time:10:07
