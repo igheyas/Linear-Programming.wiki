@@ -103,5 +103,12 @@ Next we need to find out how much money we get from these x and y values. I was 
 In the above equation x and y were the number of table and the number of bookcases we are making. So if we plug into the value of number of x and y into the equation we will get the revenue:
 <img width="1518" height="708" alt="image" src="https://github.com/user-attachments/assets/0e3ae8ae-2f80-4a1e-a46d-cc461b967201" />
 
+So we get the following revenue:
+<img width="1624" height="870" alt="image" src="https://github.com/user-attachments/assets/c16bea54-b060-4eb2-8748-047b0bc0690f" />
 
-Time:9:26
+So that much of money I am going to make from the my claimed optimum point. Now let's get back to the graph
+
+<img width="1390" height="1160" alt="image" src="https://github.com/user-attachments/assets/24d82133-d484-47d4-a58f-75c4125bab6f" />
+
+So in this optimal point I am going to make revenue 3067.
+Time:9:50
