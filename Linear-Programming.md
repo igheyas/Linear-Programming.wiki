@@ -120,5 +120,7 @@ Another vertex is much better where we create 16 table and no bookcases give us 
 
 <img width="1374" height="1092" alt="image" src="https://github.com/user-attachments/assets/831c1d01-da90-4548-921c-1c85a5654068" />
 
+Finally no surprise, If we make 0 table and 0 bookcase we get 0 revenue. So this method will say us maximum and minimum revenue on the vertex. So Revenue £3067 and £0 both are on the vertex. Now I'll go to Maple learn for this next point:
+<img width="844" height="536" alt="image" src="https://github.com/user-attachments/assets/db043bb4-35fe-49ef-b6db-c2dc96011daa" />
 
 Time:10:07
