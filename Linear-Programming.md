@@ -129,5 +129,9 @@ I will go and plot this function I have
 The last equation is a new addition. The last equation is plotted in the blue line and that blue line goes exactly through that intersection point:
 <img width="1746" height="1194" alt="image" src="https://github.com/user-attachments/assets/3ab67e51-95e3-4ffd-b005-44318b610724" />
 
+This blue line is called iso-value line:
+<img width="1444" height="1170" alt="image" src="https://github.com/user-attachments/assets/128c267e-d66f-4a4f-917e-7cba7435557f" />
 
-Time:10:07
+In iso-value line all points give the same maximum £3067 profit.
+
+Time:11:42
