@@ -111,4 +111,14 @@ So that much of money I am going to make from the my claimed optimum point. Now 
 <img width="1390" height="1160" alt="image" src="https://github.com/user-attachments/assets/24d82133-d484-47d4-a58f-75c4125bab6f" />
 
 So in this optimal point I am going to make revenue 3067.
-Time:9:50
+
+Other intersections are also interesting. For instance 0 table and 10 bookcases give us £1800 revenue--not bad:
+
+<img width="1444" height="1132" alt="image" src="https://github.com/user-attachments/assets/a63a7d61-839f-4e98-b5bc-d91cde6f89b0" />
+
+Another vertex is much better where we create 16 table and no bookcases give us £2880 revenue
+
+<img width="1374" height="1092" alt="image" src="https://github.com/user-attachments/assets/831c1d01-da90-4548-921c-1c85a5654068" />
+
+
+Time:10:07
