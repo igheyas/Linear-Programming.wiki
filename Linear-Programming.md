@@ -132,6 +132,22 @@ The last equation is a new addition. The last equation is plotted in the blue li
 This blue line is called iso-value line:
 <img width="1444" height="1170" alt="image" src="https://github.com/user-attachments/assets/128c267e-d66f-4a4f-917e-7cba7435557f" />
 
-In iso-value line all points give the same maximum £3067 profit.
+In iso-value line all points give the same maximum £3067 profit. So Iso-value line is a function where all values will give same level of profit. So we can replace it by a constant c:
+<img width="1372" height="1066" alt="image" src="https://github.com/user-attachments/assets/ab4aecee-428a-44bd-b274-d5bdb91acd99" />
+So imagine what will happen if I increase the value of C. See below that it will no longer intersect feasible region:
 
+<img width="1310" height="1124" alt="image" src="https://github.com/user-attachments/assets/839944e3-c6fe-42a2-93a6-faa34e3dd76f" />
+
+Similarly if we lower the constant value (c), we will make less money:
+<img width="1166" height="1074" alt="image" src="https://github.com/user-attachments/assets/4e02a00c-ac86-4e26-93aa-b8b3b6b1f8c0" />
+
+So the optimal value of c is the line that just kisses the feasible region and give the maximum profits.
+
+<img width="1244" height="1120" alt="image" src="https://github.com/user-attachments/assets/1258d565-f4a1-4c98-a69a-17c57a4a4c8b" />
+
+If this region is a kind of polygon, then intersects at a vertex. So the vertexes will always be my maximum value.
+
+<img width="1556" height="1118" alt="image" src="https://github.com/user-attachments/assets/0ebd04bc-0387-42ef-88a8-0db38fe17d69" />
+
+If I have a linear function, I will try to find out what is the maximum value of that linear function which are subject to a series of linear inequalities. If the feasible region looks like this (a concave), then the maximum value will be on the vertex---this is the big idea. If you have this, then can computer all the vertices as shown--some of vertices will you give the maximum value of the function--this is the concept of the linear programming.
 Time:11:42
