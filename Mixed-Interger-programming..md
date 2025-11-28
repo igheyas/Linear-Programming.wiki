@@ -18,3 +18,22 @@ Source:https://www.youtube.com/watch?v=mUjkCeLx6_4&list=PLHiHZENG6W8Dt7ub1H1RsF4
 <img width="1658" height="1028" alt="image" src="https://github.com/user-attachments/assets/f298045e-1d4f-41a9-b72a-d836ee99af94" />
 
 <img width="1868" height="956" alt="image" src="https://github.com/user-attachments/assets/8f03c658-0d95-49c1-8b05-f1e683fe1b42" />
+
+<img width="2114" height="584" alt="image" src="https://github.com/user-attachments/assets/d61f5f2c-303e-4bf5-9d16-aa7b9ad3b4bc" />
+
+<img width="2094" height="998" alt="image" src="https://github.com/user-attachments/assets/064dac83-57fc-4156-93a4-1cd6ee4fc38f" />
+
+<img width="2052" height="898" alt="image" src="https://github.com/user-attachments/assets/a6612123-6bf1-46c5-b131-d614ee772ee9" />
+
+<img width="1990" height="448" alt="image" src="https://github.com/user-attachments/assets/1695f39e-601d-4e7d-91f0-f9600e4ed335" />
+<img width="2052" height="316" alt="image" src="https://github.com/user-attachments/assets/c9acffed-9714-415a-a06f-5d1c9600001b" />
+
+So here arithmetic is combined with logic which is very powerful. 
+
+<img width="2008" height="574" alt="image" src="https://github.com/user-attachments/assets/1419dc4a-d51f-437a-9397-beb3ea792a5f" />
+<img width="1826" height="410" alt="image" src="https://github.com/user-attachments/assets/eeb5b6e8-540a-4a22-afc9-1973ca1c0dc0" />
+
+<img width="2028" height="340" alt="image" src="https://github.com/user-attachments/assets/77c97196-3707-4b87-9080-2f882daf9b07" />
+<img width="950" height="412" alt="image" src="https://github.com/user-attachments/assets/cb6ca3b2-a7da-464a-a87a-c922da6e7857" />
+
+In the next video we will discuss resource assignment problem which will be discussed throughout the lesson.
