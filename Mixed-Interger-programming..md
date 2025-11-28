@@ -37,3 +37,8 @@ So here arithmetic is combined with logic which is very powerful.
 <img width="950" height="412" alt="image" src="https://github.com/user-attachments/assets/cb6ca3b2-a7da-464a-a87a-c922da6e7857" />
 
 In the next video we will discuss resource assignment problem which will be discussed throughout the lesson.
+
+<img width="1692" height="1090" alt="image" src="https://github.com/user-attachments/assets/8e518f89-812e-4782-b11a-9d34f23bb4c5" />
+
+Source: https://www.youtube.com/watch?v=6foGNpx69N8&list=PLHiHZENG6W8Dt7ub1H1RsF4xXB_YtxXv-&index=3
+<img width="2254" height="1056" alt="image" src="https://github.com/user-attachments/assets/9eae13c9-59bf-44c9-a2b9-aa6257e7552a" />
