@@ -55,4 +55,9 @@ Consider a consulting company that has three open positions: 1) a tester positio
 
 For each resource there is a matching score which tells you how well a resource can perform a task.
 
-Time:1:13
+Now we are assigning a constraint: only one resource can be assigned to a job and at most one job can be assigned to a resource:
+
+<img width="1738" height="1074" alt="image" src="https://github.com/user-attachments/assets/66706f13-2aa2-4bc8-88fa-df9a4f87f17c" />
+
+
+Time:1:44
