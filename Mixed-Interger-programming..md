@@ -42,3 +42,17 @@ In the next video we will discuss resource assignment problem which will be disc
 
 Source: https://www.youtube.com/watch?v=6foGNpx69N8&list=PLHiHZENG6W8Dt7ub1H1RsF4xXB_YtxXv-&index=3
 <img width="2254" height="1056" alt="image" src="https://github.com/user-attachments/assets/9eae13c9-59bf-44c9-a2b9-aa6257e7552a" />
+
+In this video we will talk about a resource assignment problem which will be used through out the video.
+
+<img width="1886" height="888" alt="image" src="https://github.com/user-attachments/assets/6455d804-97b0-4c62-8030-51c352ed9a0e" />
+
+Consider a consulting company that has three open positions: 1) a tester position, 2) a Java developer position, and 3)an architect position. It has three top resources to perform any of these tasks: these resources are Carloes, Joe and Monika.
+
+<img width="1728" height="1020" alt="image" src="https://github.com/user-attachments/assets/efcef206-313e-468d-85ad-bc68e7e9f82b" />
+
+<img width="1842" height="1062" alt="image" src="https://github.com/user-attachments/assets/20978e2b-4499-4008-a8e4-9904d4042d6d" />
+
+For each resource there is a matching score which tells you how well a resource can perform a task.
+
+Time:1:13
