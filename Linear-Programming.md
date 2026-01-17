@@ -1,3 +1,8 @@
+# Linear Programming (GEM):
+<img width="1624" height="702" alt="image" src="https://github.com/user-attachments/assets/93cbab53-5027-4530-98d3-c67c68de7a9a" />
+<img width="1490" height="794" alt="image" src="https://github.com/user-attachments/assets/1d5141bc-3b62-4c47-a2fb-5dea87a549d2" />
+
+
 Source:https://www.youtube.com/watch?v=K7TL5NMlKIk
 Today we will talk about a powerful optimisation technique "Linear Programming".
 
