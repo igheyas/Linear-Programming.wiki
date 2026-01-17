@@ -150,3 +150,5 @@ If this region is a kind of polygon, then intersects at a vertex. So the vertexe
 <img width="1556" height="1118" alt="image" src="https://github.com/user-attachments/assets/0ebd04bc-0387-42ef-88a8-0db38fe17d69" />
 
 If I have a linear function, I will try to find out what is the maximum value of that linear function which are subject to a series of linear inequalities. If the feasible region looks like this (a concave), then the maximum value will be on the vertex---this is the big idea. If you have this, then can computer all the vertices as shown--some of vertices will you give the maximum value of the function--this is the concept of the linear programming.
+
+
