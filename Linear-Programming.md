@@ -8,6 +8,13 @@
 <img width="1632" height="1048" alt="image" src="https://github.com/user-attachments/assets/1aca2bd8-4d1c-4ad0-9a12-dea8ac909124" />
 <img width="1482" height="600" alt="image" src="https://github.com/user-attachments/assets/cab54fad-c1db-432b-9051-13f7036ef601" />
 
+<img width="1588" height="866" alt="image" src="https://github.com/user-attachments/assets/36c6958d-d9dc-4144-86d6-20e003cddc26" />
+<img width="1556" height="790" alt="image" src="https://github.com/user-attachments/assets/d868442d-7abe-49ac-ac37-db47b0efe2e2" />
+<img width="1494" height="512" alt="image" src="https://github.com/user-attachments/assets/f12dbcfd-9e62-41c7-8935-381b281a52e0" />
+<img width="1582" height="308" alt="image" src="https://github.com/user-attachments/assets/550042e7-0411-4fb4-8879-e14a7f0bb278" />
+
+
+###################################
 Source:https://www.youtube.com/watch?v=K7TL5NMlKIk
 Today we will talk about a powerful optimisation technique "Linear Programming".
 
