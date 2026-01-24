@@ -32,10 +32,12 @@
 <img width="980" height="444" alt="image" src="https://github.com/user-attachments/assets/38b4702a-129c-4ce0-af17-c3a1c93f9fda" />
 <img width="1218" height="440" alt="image" src="https://github.com/user-attachments/assets/96c3c4ec-0198-4e7d-8b64-525b5c34e7c3" />
 <img width="1610" height="556" alt="image" src="https://github.com/user-attachments/assets/901ba8c9-6cb8-4b2e-bcf9-b0733fa62020" />
+QQQQQQQQQQQQQQQQQQQQQQQQQQQQ
 <img width="1112" height="662" alt="image" src="https://github.com/user-attachments/assets/c8644d2f-12de-4758-b713-ef52fad101e4" />
 <img width="528" height="494" alt="image" src="https://github.com/user-attachments/assets/027358d5-d52d-4813-a094-cd02ee948490" />
 <img width="954" height="568" alt="image" src="https://github.com/user-attachments/assets/b684c403-b9fd-4679-8ea0-ff9bcba6f14b" />
-
+Here b=batch
+<img width="808" height="164" alt="image" src="https://github.com/user-attachments/assets/575a700b-85bd-4884-b2f1-25338c808ee4" />
 
 ###################################
 Source:https://www.youtube.com/watch?v=K7TL5NMlKIk
