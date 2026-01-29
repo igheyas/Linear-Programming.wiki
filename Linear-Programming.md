@@ -45,7 +45,7 @@
 
 <img width="1958" height="806" alt="image" src="https://github.com/user-attachments/assets/ea49ca6b-282d-403f-a8e4-5fbe331538d5" />
 <img width="1936" height="590" alt="image" src="https://github.com/user-attachments/assets/94a21567-5990-4968-9c23-685dc13fd926" />
-Lllllllllllllllllllllllllll
+
 <img width="1930" height="622" alt="image" src="https://github.com/user-attachments/assets/1bdf7bd3-ed38-48b6-acfa-17e8e27ea7be" />
 <img width="1880" height="932" alt="image" src="https://github.com/user-attachments/assets/dfbf037d-09ce-4be9-9cb0-0a1b113047c2" />
 <img width="1816" height="652" alt="image" src="https://github.com/user-attachments/assets/d9c938ea-d297-4fd9-b0f2-82ed679b1580" />
@@ -73,6 +73,16 @@ Lllllllllllllllllllllllllll
 <img width="1030" height="648" alt="image" src="https://github.com/user-attachments/assets/83e2c0e4-1ae3-42b6-beb9-1f31c8e9c0df" />
 <img width="1812" height="426" alt="image" src="https://github.com/user-attachments/assets/d3ba25bd-a358-41e7-8a08-f9811ec90dd3" />
 <img width="1754" height="176" alt="image" src="https://github.com/user-attachments/assets/a809498d-038e-438f-afe5-bfc1083cc246" />
+<img width="1938" height="890" alt="image" src="https://github.com/user-attachments/assets/89d63bf7-f9cf-447d-a791-b238f9bc6745" />
+
+<img width="932" height="576" alt="image" src="https://github.com/user-attachments/assets/f4f6a2c7-5121-434b-ba6e-e0dfba23d512" />
+<img width="1786" height="698" alt="image" src="https://github.com/user-attachments/assets/bc68942b-e4c7-4bf3-8098-645211ada72b" />
+<img width="908" height="502" alt="image" src="https://github.com/user-attachments/assets/aa899d8c-1a5b-45df-8e7f-93f5090b1cfa" />
+
+
+<img width="702" height="470" alt="image" src="https://github.com/user-attachments/assets/439cfa86-6960-40b9-bb8b-ccde3c4e5d8b" />
+<img width="950" height="778" alt="image" src="https://github.com/user-attachments/assets/6e00013d-1955-4ba1-afc6-5f98d8b90075" />
+<img width="1834" height="720" alt="image" src="https://github.com/user-attachments/assets/43242ec6-ef39-4430-8a5d-092c8b67e71b" />
 
 ###################################
 Source:https://www.youtube.com/watch?v=K7TL5NMlKIk
@@ -228,13 +238,3 @@ If this region is a kind of polygon, then intersects at a vertex. So the vertexe
 
 If I have a linear function, I will try to find out what is the maximum value of that linear function which are subject to a series of linear inequalities. If the feasible region looks like this (a concave), then the maximum value will be on the vertex---this is the big idea. If you have this, then can computer all the vertices as shown--some of vertices will you give the maximum value of the function--this is the concept of the linear programming.
 ppppppppppppppppppppppppppppppppppppppp
-<img width="1938" height="890" alt="image" src="https://github.com/user-attachments/assets/89d63bf7-f9cf-447d-a791-b238f9bc6745" />
-MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
-<img width="932" height="576" alt="image" src="https://github.com/user-attachments/assets/f4f6a2c7-5121-434b-ba6e-e0dfba23d512" />
-<img width="1786" height="698" alt="image" src="https://github.com/user-attachments/assets/bc68942b-e4c7-4bf3-8098-645211ada72b" />
-<img width="908" height="502" alt="image" src="https://github.com/user-attachments/assets/aa899d8c-1a5b-45df-8e7f-93f5090b1cfa" />
-
-NNNNNNNNNNNNNNNNNNNNNNNNNNNN
-<img width="702" height="470" alt="image" src="https://github.com/user-attachments/assets/439cfa86-6960-40b9-bb8b-ccde3c4e5d8b" />
-<img width="950" height="778" alt="image" src="https://github.com/user-attachments/assets/6e00013d-1955-4ba1-afc6-5f98d8b90075" />
-<img width="1834" height="720" alt="image" src="https://github.com/user-attachments/assets/43242ec6-ef39-4430-8a5d-092c8b67e71b" />
