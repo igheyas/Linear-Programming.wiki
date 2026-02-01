@@ -84,6 +84,17 @@
 <img width="950" height="778" alt="image" src="https://github.com/user-attachments/assets/6e00013d-1955-4ba1-afc6-5f98d8b90075" />
 <img width="1834" height="720" alt="image" src="https://github.com/user-attachments/assets/43242ec6-ef39-4430-8a5d-092c8b67e71b" />
 
+<img width="1972" height="862" alt="image" src="https://github.com/user-attachments/assets/793e25fb-ed17-4fac-b560-b5b8998b0cb6" />
+<img width="1374" height="726" alt="image" src="https://github.com/user-attachments/assets/73de9506-46ec-44b5-bbee-3f1d426c2a0a" />
+
+<img width="1478" height="502" alt="image" src="https://github.com/user-attachments/assets/3e14cdb5-6129-436d-89b6-d14794f01e7d" />
+<img width="876" height="504" alt="image" src="https://github.com/user-attachments/assets/05f108eb-1123-445a-be06-0bd84891ef82" />
+<img width="1116" height="810" alt="image" src="https://github.com/user-attachments/assets/03ffdab5-fd34-447a-8cf1-fae5e13f4e8a" />
+<img width="946" height="430" alt="image" src="https://github.com/user-attachments/assets/fa83d591-78e8-4cbb-b655-0a75b1666cd5" />
+<img width="1090" height="782" alt="image" src="https://github.com/user-attachments/assets/97c25858-8232-4b4d-ad1b-48e5808a9333" />
+<img width="1718" height="588" alt="image" src="https://github.com/user-attachments/assets/c3dde701-dce0-407c-83dd-c6682cfb8b8d" />
+<img width="1920" height="782" alt="image" src="https://github.com/user-attachments/assets/2da509bc-e681-487d-b28b-64e84593de1e" />
+
 ###################################
 Source:https://www.youtube.com/watch?v=K7TL5NMlKIk
 Today we will talk about a powerful optimisation technique "Linear Programming".
